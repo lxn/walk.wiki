@@ -4,4 +4,4 @@ The drawing example in all its glory ;)
 
 ![File browser example](https://github.com/lxn/walk/raw/master/data/filebrowser.png)
 
-The filebrowser example makes some use of Splitter, TreeView, ListView and WebView
+The filebrowser example makes some use of Splitter, TreeView, TableView and WebView
